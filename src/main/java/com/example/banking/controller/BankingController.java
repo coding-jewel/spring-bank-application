@@ -10,7 +10,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("api")
-public class BankingController {
+public class Controller {
 
   private final BankingService bankingService;
   private final CustomerService customerService;
